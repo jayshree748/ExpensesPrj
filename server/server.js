@@ -15,7 +15,8 @@ const app = express();
 // --- FIX START: Robust CORS Configuration ---
 // Allow configuring allowed origins via env var `ALLOWED_ORIGINS` (comma-separated)
 const defaultAllowed = [
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "https://expenses-prj-pf48.vercel.app"
 ];
 const allowedOriginsRaw = process.env.ALLOWED_ORIGINS
     ? process.env.ALLOWED_ORIGINS.split(',').map(s => s.trim())
