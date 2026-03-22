@@ -11,7 +11,7 @@ const Hero = () => {
                 <h1 className='font-playfair text-2xl md:text-5xl md:text-[56px] md:leading-[56px] font-bold md:font-extrabold max-w-xl mt-4'>
                     Find your perfect financial rhythm ExpenseIQ keeps your spending in sync.
                 </h1>
-
+                
                 <p className='max-w-130 mt-2 text-sm md:text-base'>
                     Discover your smartest money path — track, predict, and save with AI.
                 </p>
